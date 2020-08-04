@@ -1,5 +1,7 @@
 ## Cemu
 
+(Note: I have Cemu installed through Lutris and I strongly recommend it)
+
 * Motion controls: In `Options > GamePad motion source`, select a DSU device.
 * Input: Either enable `Options > GamePad motion source > Also use for buttons/axes` for default mappings (first image) or go into Input Settings and configure buttons manually (you can also use the original dinput device for this instead of the DSU device).
 
@@ -9,6 +11,31 @@
 
 ## Dolphin
 
-![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin1.png)
+(Note: If these options/tabs aren't present in your Dolphin, check if your version isn't too old)
+
+Start by adding an emulated Wii Remote.
+
+Select your DSU device:
 
 ![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin1.png)
+
+* Input: Just configure inputs as usual.
+
+* Rumble: Cemuhook doesn't work with rumble data, but you can still select the original joystick device for rumble:
+
+![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin2.png)
+
+* Motion controls: In the `Motion Input` tab, enable the DSU client in `Alternate Input Sources`:
+
+![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin3.png)
+
+Just leave the other settings as default. If the previews are moving, it's working properly. Also set a button for `Recenter` because the emulated pointer will lose its reference all the time due to gyro discalibration. It's expected as there's no IR pointer like the wiimote, so it loses track of the initial rotation over time.
+
+![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin4.png)
+
+## Citra
+
+* Input: Just configure input as usual.
+* Motion controls: In the input configuration screen, go into `Motion/Touch...` and set CemuhookUDP as Motion Provider.
+
+![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/citra2.png)
