@@ -33,6 +33,8 @@ Just leave the other settings as default. If the previews are moving, it's worki
 
 ![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin4.png)
 
+* When emulating a sideways wiimote, use the `Sideways Wii Remote` option instead of changing the motion configuration.
+
 ## Citra
 
 * Input: Just configure input as usual.
