@@ -1,3 +1,9 @@
+## Index
+
+* [Cemu](#Cemu)
+* [Dolphin](#Dolphin)
+* [Citra](#Citra)
+
 ## Cemu
 
 (Note: I have Cemu installed through Lutris and I strongly recommend it)
