@@ -31,6 +31,8 @@ Select your DSU device:
 
 Just leave the other settings as default. If the previews are moving, it's working properly. Also set a button for `Recenter` because the emulated pointer will lose its reference all the time due to gyro discalibration. It's expected as there's no IR pointer like the wiimote, so it loses track of the initial rotation over time.
 
+For games such as The Legend of Zelda: Skyward Sword, I noticed Link's hand tends to recenter itself and the cursor on menus won't go all the way left or right. To fix this, I change `Motion Input tab → Total Yaw` to `50` and `Motion Simulation tab → Total Yaw, Total Pitch` both also to `50`. Works great for me with these values. This config also goes well with non-MotionPlus games so that's my default.
+
 ![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin4.png)
 
 * When emulating a sideways wiimote, use the `Sideways Wii Remote` option instead of changing the motion configuration.
