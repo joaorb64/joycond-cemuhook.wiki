@@ -3,6 +3,7 @@
 * [Cemu](#Cemu)
 * [Dolphin](#Dolphin)
 * [Citra](#Citra)
+* [Yuzu](#Yuzu)
 
 ## Cemu
 
@@ -39,6 +40,8 @@ Just leave the other settings as default. If the previews are moving, it's worki
 
 For games such as The Legend of Zelda: Skyward Sword, I noticed Link's hand tends to recenter itself and the cursor on menus won't go all the way left or right. To fix this, I change `Motion Input tab → Total Yaw` to `50` and `Motion Simulation tab → Total Yaw, Total Pitch` both also to `50`. Works great for me with these values. This config also goes well with non-MotionPlus games so that's my default.
 
+* Nunchuck motion: Then, go to the `Extension Motion Input` tab. Right click each option, identify which DSU device you want for Nunchuck motion and select it. The option names have matching names with the motion inputs.
+
 ![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin4.png)
 
 * When emulating a sideways wiimote, use the `Sideways Wii Remote` option instead of changing the motion configuration.
@@ -49,3 +52,14 @@ For games such as The Legend of Zelda: Skyward Sword, I noticed Link's hand tend
 * Motion controls: In the input configuration screen, go into `Motion/Touch...` and set CemuhookUDP as Motion Provider.
 
 ![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/citra2.png)
+
+## Yuzu
+
+* Make sure Motion is enabled and the UDP server is configured.
+* Input: Either configure inputs individually or enable `Use button mapping`.
+
+![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/yuzu1.png)
+![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/yuzu2.png)
+
+* Motion controls: Select a Motion to configure and shake your controller.
+![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/yuzu3.png)
