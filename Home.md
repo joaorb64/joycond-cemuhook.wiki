@@ -40,7 +40,7 @@ Just leave the other settings as default. If the previews are moving, it's worki
 
 For games such as The Legend of Zelda: Skyward Sword, I noticed Link's hand tends to recenter itself and the cursor on menus won't go all the way left or right. To fix this, I change `Motion Input tab → Total Yaw` to `50` and `Motion Simulation tab → Total Yaw, Total Pitch` both also to `50`. Works great for me with these values. This config also goes well with non-MotionPlus games so that's my default.
 
-* Nunchuck motion: Then, go to the `Extension Motion Input` tab. Right click each option, identify which DSU device you want for Nunchuck motion and select it. The option names have matching names with the motion inputs.
+* Nunchuck motion: Configure a Nunchuck as the connected extension. Then, go to the `Extension Motion Input` tab. Right click each option, identify which DSU device you want for Nunchuck motion and select it. The option names have matching names with the motion inputs.
 
 ![](https://github.com/joaorb64/joycond-cemuhook/blob/media/wiki/dolphin4.png)
 
